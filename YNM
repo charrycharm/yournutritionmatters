@@ -1,0 +1,3022 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Nutrition Matters - Wellness Coach &amp; Entrepreneur</title>
+    <meta name="description" content="Transform your health and life with personalized wellness coaching, nutrition guidance, and premium USANA products. Your nutrition matters - let's make it count.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2c7a7b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Nutrition Matters">
+    <link rel="apple-touch-icon" href="icon-192x192.png">
+</head>
+<body class=""><a href="#home" class="skip-link" style="position: absolute; top: -40px; left: 6px; background: var(--primary-color); color: white; padding: 8px; text-decoration: none; border-radius: 4px; z-index: 1001; transition: top 0.3s;">Skip to main content</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>YOUR NUTRITION MATTERS</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#newsletter" class="nav-link cta-button">Get Updates</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Health, Transform Your Life</h1>
+            <p class="hero-tagline">YOUR NUTRITION MATTERS</p>
+            <p class="hero-description">Welcome to your journey toward optimal wellness. As your dedicated wellness coach and nutrition expert, I'm here to guide you toward a healthier, more vibrant life through personalized coaching and premium nutrition solutions.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary" style="transform: translateY(0px) scale(1);">Discover My Services</a>
+                <a href="#contact" class="btn btn-secondary">Start Your Journey</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-heart"></i>
+                <p>Your Wellness Journey Starts Here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Your Wellness Partner</h2>
+                <p class="section-subtitle">From struggling with my own health to empowering others - this is my story</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hi, I'm [Your Name] - Your Dedicated Wellness Coach</h3>
+                    <p>Like many busy moms, I once found myself exhausted, overwhelmed, and putting everyone else's needs before my own health. That all changed when I discovered the transformative power of proper nutrition and holistic wellness.</p>
+                    
+                    <p>Today, I'm a certified wellness coach, successful entrepreneur, and passionate advocate for the belief that <strong>YOUR NUTRITION MATTERS</strong>. My journey from burnout to balance wasn't easy, but it taught me invaluable lessons I now share with amazing women just like you.</p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certified Wellness Coach</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-business-time"></i>
+                            <span>Successful Entrepreneur</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-users"></i>
+                            <span>USANA Partner &amp; Mentor</span>
+                        </div>
+                    </div>
+                    
+                    <p>As a dropshipper and business mentor, I understand the challenges of balancing entrepreneurial ambitions with family life and personal health. I've built multiple successful businesses while prioritizing my wellness, and I'm here to show you how you can do the same.</p>
+                    
+                    <blockquote>
+                        "When you invest in your nutrition and wellness, you're not just changing your life - you're transforming your entire family's future."
+                    </blockquote>
+                    
+                    <a href="#contact" class="btn btn-primary">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Products Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transform Your Life with Premium Wellness Solutions</h2>
+                <p class="section-subtitle">Because YOUR NUTRITION MATTERS - invest in solutions that deliver real results</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Wellness Coaching -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Personalized Wellness Coaching</h3>
+                    <p>One-on-one guidance tailored to your unique lifestyle, goals, and challenges. Get the support you need to create lasting change.</p>
+                    <ul class="service-features">
+                        <li>Custom nutrition plans</li>
+                        <li>Lifestyle optimization strategies</li>
+                        <li>Ongoing support &amp; accountability</li>
+                        <li>Stress management techniques</li>
+                    </ul>
+                    <div class="service-price">Starting at $197/month</div>
+                    <a href="#contact" class="btn btn-outline">Schedule Consultation</a>
+                </div>
+
+                <!-- USANA Products -->
+                <div class="service-card featured animate-on-scroll">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Premium USANA Nutrition</h3>
+                    <p>Science-backed, pharmaceutical-grade supplements that I personally use and trust. Transform your health from the inside out.</p>
+                    <ul class="service-features">
+                        <li>Essentials vitamin &amp; mineral packs</li>
+                        <li>Targeted health solutions</li>
+                        <li>Weight management systems</li>
+                        <li>Premium skincare line</li>
+                    </ul>
+                    <div class="service-price">Products from $29-$150</div>
+                    <a href="#contact" class="btn btn-primary">Explore Products</a>
+                </div>
+
+                <!-- Group Programs -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Wellness Community Programs</h3>
+                    <p>Join like-minded women in our supportive group programs designed for busy moms and entrepreneurs.</p>
+                    <ul class="service-features">
+                        <li>Monthly group coaching calls</li>
+                        <li>Private Facebook community</li>
+                        <li>Meal planning workshops</li>
+                        <li>Business mentorship</li>
+                    </ul>
+                    <div class="service-price">$67/month</div>
+                    <a href="#contact" class="btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <div class="services-benefits">
+                <h3>Why Choose My Approach?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Proven results with hundreds of satisfied clients</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Holistic approach addressing mind, body, and lifestyle</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Premium products backed by scientific research</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Ongoing support and community connection</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Ready to Prioritize Your Health?</h3>
+                <p>Don't wait another day to start feeling your best. Your future self will thank you.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Start Your Transformation Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real Stories, Real Results</h2>
+                <p class="section-subtitle">See how prioritizing nutrition has transformed lives</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Working with [Your Name] completely changed my relationship with food and my body. I've lost 35 pounds, have more energy than ever, and finally feel confident in my own skin. The USANA products were a game-changer!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah M.</h4>
+                            <span>Busy Mom of 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"As an entrepreneur, I thought I had to sacrifice my health for success. [Your Name] showed me how to have both. I'm more productive, focused, and energized than I've been in years. My business is thriving too!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Jessica L.</h4>
+                            <span>Online Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"I was skeptical about supplements until I tried USANA through [Your Name]'s recommendation. The quality is incredible, and I finally found products that actually work. My skin is glowing and my energy is through the roof!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria R.</h4>
+                            <span>Working Professional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The group coaching program was exactly what I needed. Having a supportive community of women going through similar challenges made all the difference. We're not just losing weight - we're gaining life!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Amanda K.</h4>
+                            <span>Community Member</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Lives Transformed</p>
+                </div>
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat">
+                    <h3>5 Years</h3>
+                    <p>Coaching Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Community Support</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Your Success Story Starts Here</h3>
+                <p>Join hundreds of women who have transformed their lives. Because YOUR NUTRITION MATTERS.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Begin Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Wellness Wisdom Blog</h2>
+                <p class="section-subtitle">Your hub for health, lifestyle, and entrepreneurship insights</p>
+            </div>
+            
+            <div class="blog-intro">
+                <p>Welcome to my corner of the internet where I share evidence-based nutrition tips, entrepreneurship strategies, and real-life wellness advice for busy women who refuse to settle for "good enough." Because remember - <strong>YOUR NUTRITION MATTERS</strong>, and so does your success.</p>
+            </div>
+
+            <div class="blog-categories">
+                <h3>Explore Categories</h3>
+                <div class="categories-grid">
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-apple-alt"></i>
+                        <h4>Nutrition Science</h4>
+                        <p>Evidence-based nutrition facts, supplement guides, and meal planning strategies.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-dumbbell"></i>
+                        <h4>Healthy Living</h4>
+                        <p>Lifestyle tips, fitness routines, and wellness practices for busy women.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Entrepreneurship</h4>
+                        <p>Business strategies, success mindset, and balancing work with wellness.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-users"></i>
+                        <h4>Community Stories</h4>
+                        <p>Client success stories, transformation journeys, and motivational content.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-posts">
+                <h3>Featured Articles</h3>
+                <div class="posts-grid">
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Nutrition Science</span>
+                            <h4>5 Supplements Every Busy Mom Needs for Optimal Energy</h4>
+                            <p>Discover the science-backed supplements that can transform your energy levels and support your busy lifestyle...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Entrepreneurship</span>
+                            <h4>Building a Wellness Business While Prioritizing Your Health</h4>
+                            <p>Learn how to grow a successful business without sacrificing your well-being or family time...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Healthy Living</span>
+                            <h4>The 15-Minute Morning Routine That Changed Everything</h4>
+                            <p>Simple, science-backed morning habits that will boost your energy and set you up for success...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="blog-signup">
+                <div class="signup-content">
+                    <h3>Never Miss a Post</h3>
+                    <p>Get weekly wellness tips, nutrition insights, and entrepreneurship strategies delivered straight to your inbox.</p>
+                    <form class="inline-signup">
+                        <input type="email" placeholder="Enter your email address" required="">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the YOUR NUTRITION MATTERS Community</h2>
+                    <p>Get exclusive access to:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Weekly nutrition tips and recipes</li>
+                        <li><i class="fas fa-check"></i> Free wellness resources and guides</li>
+                        <li><i class="fas fa-check"></i> First access to new programs and products</li>
+                        <li><i class="fas fa-check"></i> Member-only discounts and promotions</li>
+                        <li><i class="fas fa-check"></i> Inspiring success stories from our community</li>
+                    </ul>
+                </div>
+                <div class="newsletter-form">
+                    <h3>Start Your Wellness Journey Today</h3>
+                    <form id="newsletter-form">
+                        <input type="text" name="name" placeholder="Your First Name" required="">
+                        <input type="email" name="email" placeholder="Your Email Address" required="">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="consent" required="">
+                            <span class="checkmark"></span>
+                            I agree to receive wellness tips and updates from YOUR NUTRITION MATTERS
+                        </label>
+                        <button type="submit" class="btn btn-primary btn-large">Join Our Community</button>
+                    </form>
+                    <p class="privacy-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Connect &amp; Transform Your Health Together</h2>
+                <p class="section-subtitle">Ready to make YOUR NUTRITION MATTER? I'm here to support your journey.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Whether you're ready to start coaching, have questions about USANA products, or want to explore business opportunities, I'd love to hear from you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>hello@yournutritionmatters.com</p>
+                                <a href="mailto:hello@yournutritionmatters.com" class="btn btn-outline">Send Email</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call or Text</h4>
+                                <p>(555) 123-WELL (9355)</p>
+                                <a href="tel:+15551239355" class="btn btn-outline">Call Now</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Schedule a Call</h4>
+                                <p>Book your free 30-minute consultation</p>
+                                <a href="#" class="btn btn-primary">Book Call</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow My Journey</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <form id="contact-form" class="contact-form">
+                        <h3>Send Me a Message</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Full Name" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email Address" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone Number (Optional)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select name="interest" required="">
+                                <option value="">What are you most interested in?</option>
+                                <option value="coaching">Personal Wellness Coaching</option>
+                                <option value="products">USANA Products</option>
+                                <option value="group">Group Programs</option>
+                                <option value="business">Business Opportunity</option>
+                                <option value="speaking">Speaking/Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Tell me about your wellness goals or questions..." required=""></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="updates" checked="">
+                                <span class="checkmark"></span>
+                                Yes, I'd like to receive wellness tips and updates
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-guarantee">
+                <div class="guarantee-content">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h4>My Promise to You</h4>
+                        <p>I personally respond to every message within 24 hours. Your wellness journey is important to me, and you deserve personalized attention and support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YOUR NUTRITION MATTERS</h3>
+                    <p>Empowering women to transform their health, build successful businesses, and create the life they deserve through the power of proper nutrition and holistic wellness.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wellness Coaching</a></li>
+                        <li><a href="#services">USANA Products</a></li>
+                        <li><a href="#services">Group Programs</a></li>
+                        <li><a href="#contact">Business Opportunity</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#newsletter">Free Newsletter</a></li>
+                        <li><a href="#">Wellness Guide</a></li>
+                        <li><a href="#">Nutrition Tips</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2024 Your Nutrition Matters. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="footer-tagline">
+                    <p><strong>YOUR NUTRITION MATTERS</strong> - Transform your health, transform your life.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+
+</body></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Nutrition Matters - Wellness Coach &amp; Entrepreneur</title>
+    <meta name="description" content="Transform your health and life with personalized wellness coaching, nutrition guidance, and premium USANA products. Your nutrition matters - let's make it count.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2c7a7b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Nutrition Matters">
+    <link rel="apple-touch-icon" href="icon-192x192.png">
+</head>
+<body class=""><a href="#home" class="skip-link" style="position: absolute; top: -40px; left: 6px; background: var(--primary-color); color: white; padding: 8px; text-decoration: none; border-radius: 4px; z-index: 1001; transition: top 0.3s;">Skip to main content</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>YOUR NUTRITION MATTERS</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#newsletter" class="nav-link cta-button">Get Updates</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Health, Transform Your Life</h1>
+            <p class="hero-tagline">YOUR NUTRITION MATTERS</p>
+            <p class="hero-description">Welcome to your journey toward optimal wellness. As your dedicated wellness coach and nutrition expert, I'm here to guide you toward a healthier, more vibrant life through personalized coaching and premium nutrition solutions.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary" style="transform: translateY(0px) scale(1);">Discover My Services</a>
+                <a href="#contact" class="btn btn-secondary">Start Your Journey</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-heart"></i>
+                <p>Your Wellness Journey Starts Here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Your Wellness Partner</h2>
+                <p class="section-subtitle">From struggling with my own health to empowering others - this is my story</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hi, I'm [Your Name] - Your Dedicated Wellness Coach</h3>
+                    <p>Like many busy moms, I once found myself exhausted, overwhelmed, and putting everyone else's needs before my own health. That all changed when I discovered the transformative power of proper nutrition and holistic wellness.</p>
+                    
+                    <p>Today, I'm a certified wellness coach, successful entrepreneur, and passionate advocate for the belief that <strong>YOUR NUTRITION MATTERS</strong>. My journey from burnout to balance wasn't easy, but it taught me invaluable lessons I now share with amazing women just like you.</p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certified Wellness Coach</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-business-time"></i>
+                            <span>Successful Entrepreneur</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-users"></i>
+                            <span>USANA Partner &amp; Mentor</span>
+                        </div>
+                    </div>
+                    
+                    <p>As a dropshipper and business mentor, I understand the challenges of balancing entrepreneurial ambitions with family life and personal health. I've built multiple successful businesses while prioritizing my wellness, and I'm here to show you how you can do the same.</p>
+                    
+                    <blockquote>
+                        "When you invest in your nutrition and wellness, you're not just changing your life - you're transforming your entire family's future."
+                    </blockquote>
+                    
+                    <a href="#contact" class="btn btn-primary">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Products Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transform Your Life with Premium Wellness Solutions</h2>
+                <p class="section-subtitle">Because YOUR NUTRITION MATTERS - invest in solutions that deliver real results</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Wellness Coaching -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Personalized Wellness Coaching</h3>
+                    <p>One-on-one guidance tailored to your unique lifestyle, goals, and challenges. Get the support you need to create lasting change.</p>
+                    <ul class="service-features">
+                        <li>Custom nutrition plans</li>
+                        <li>Lifestyle optimization strategies</li>
+                        <li>Ongoing support &amp; accountability</li>
+                        <li>Stress management techniques</li>
+                    </ul>
+                    <div class="service-price">Starting at $197/month</div>
+                    <a href="#contact" class="btn btn-outline">Schedule Consultation</a>
+                </div>
+
+                <!-- USANA Products -->
+                <div class="service-card featured animate-on-scroll">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Premium USANA Nutrition</h3>
+                    <p>Science-backed, pharmaceutical-grade supplements that I personally use and trust. Transform your health from the inside out.</p>
+                    <ul class="service-features">
+                        <li>Essentials vitamin &amp; mineral packs</li>
+                        <li>Targeted health solutions</li>
+                        <li>Weight management systems</li>
+                        <li>Premium skincare line</li>
+                    </ul>
+                    <div class="service-price">Products from $29-$150</div>
+                    <a href="#contact" class="btn btn-primary">Explore Products</a>
+                </div>
+
+                <!-- Group Programs -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Wellness Community Programs</h3>
+                    <p>Join like-minded women in our supportive group programs designed for busy moms and entrepreneurs.</p>
+                    <ul class="service-features">
+                        <li>Monthly group coaching calls</li>
+                        <li>Private Facebook community</li>
+                        <li>Meal planning workshops</li>
+                        <li>Business mentorship</li>
+                    </ul>
+                    <div class="service-price">$67/month</div>
+                    <a href="#contact" class="btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <div class="services-benefits">
+                <h3>Why Choose My Approach?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Proven results with hundreds of satisfied clients</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Holistic approach addressing mind, body, and lifestyle</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Premium products backed by scientific research</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Ongoing support and community connection</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Ready to Prioritize Your Health?</h3>
+                <p>Don't wait another day to start feeling your best. Your future self will thank you.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Start Your Transformation Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real Stories, Real Results</h2>
+                <p class="section-subtitle">See how prioritizing nutrition has transformed lives</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Working with [Your Name] completely changed my relationship with food and my body. I've lost 35 pounds, have more energy than ever, and finally feel confident in my own skin. The USANA products were a game-changer!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah M.</h4>
+                            <span>Busy Mom of 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"As an entrepreneur, I thought I had to sacrifice my health for success. [Your Name] showed me how to have both. I'm more productive, focused, and energized than I've been in years. My business is thriving too!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Jessica L.</h4>
+                            <span>Online Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"I was skeptical about supplements until I tried USANA through [Your Name]'s recommendation. The quality is incredible, and I finally found products that actually work. My skin is glowing and my energy is through the roof!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria R.</h4>
+                            <span>Working Professional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The group coaching program was exactly what I needed. Having a supportive community of women going through similar challenges made all the difference. We're not just losing weight - we're gaining life!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Amanda K.</h4>
+                            <span>Community Member</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Lives Transformed</p>
+                </div>
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat">
+                    <h3>5 Years</h3>
+                    <p>Coaching Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Community Support</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Your Success Story Starts Here</h3>
+                <p>Join hundreds of women who have transformed their lives. Because YOUR NUTRITION MATTERS.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Begin Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Wellness Wisdom Blog</h2>
+                <p class="section-subtitle">Your hub for health, lifestyle, and entrepreneurship insights</p>
+            </div>
+            
+            <div class="blog-intro">
+                <p>Welcome to my corner of the internet where I share evidence-based nutrition tips, entrepreneurship strategies, and real-life wellness advice for busy women who refuse to settle for "good enough." Because remember - <strong>YOUR NUTRITION MATTERS</strong>, and so does your success.</p>
+            </div>
+
+            <div class="blog-categories">
+                <h3>Explore Categories</h3>
+                <div class="categories-grid">
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-apple-alt"></i>
+                        <h4>Nutrition Science</h4>
+                        <p>Evidence-based nutrition facts, supplement guides, and meal planning strategies.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-dumbbell"></i>
+                        <h4>Healthy Living</h4>
+                        <p>Lifestyle tips, fitness routines, and wellness practices for busy women.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Entrepreneurship</h4>
+                        <p>Business strategies, success mindset, and balancing work with wellness.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-users"></i>
+                        <h4>Community Stories</h4>
+                        <p>Client success stories, transformation journeys, and motivational content.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-posts">
+                <h3>Featured Articles</h3>
+                <div class="posts-grid">
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Nutrition Science</span>
+                            <h4>5 Supplements Every Busy Mom Needs for Optimal Energy</h4>
+                            <p>Discover the science-backed supplements that can transform your energy levels and support your busy lifestyle...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Entrepreneurship</span>
+                            <h4>Building a Wellness Business While Prioritizing Your Health</h4>
+                            <p>Learn how to grow a successful business without sacrificing your well-being or family time...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Healthy Living</span>
+                            <h4>The 15-Minute Morning Routine That Changed Everything</h4>
+                            <p>Simple, science-backed morning habits that will boost your energy and set you up for success...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="blog-signup">
+                <div class="signup-content">
+                    <h3>Never Miss a Post</h3>
+                    <p>Get weekly wellness tips, nutrition insights, and entrepreneurship strategies delivered straight to your inbox.</p>
+                    <form class="inline-signup">
+                        <input type="email" placeholder="Enter your email address" required="">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the YOUR NUTRITION MATTERS Community</h2>
+                    <p>Get exclusive access to:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Weekly nutrition tips and recipes</li>
+                        <li><i class="fas fa-check"></i> Free wellness resources and guides</li>
+                        <li><i class="fas fa-check"></i> First access to new programs and products</li>
+                        <li><i class="fas fa-check"></i> Member-only discounts and promotions</li>
+                        <li><i class="fas fa-check"></i> Inspiring success stories from our community</li>
+                    </ul>
+                </div>
+                <div class="newsletter-form">
+                    <h3>Start Your Wellness Journey Today</h3>
+                    <form id="newsletter-form">
+                        <input type="text" name="name" placeholder="Your First Name" required="">
+                        <input type="email" name="email" placeholder="Your Email Address" required="">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="consent" required="">
+                            <span class="checkmark"></span>
+                            I agree to receive wellness tips and updates from YOUR NUTRITION MATTERS
+                        </label>
+                        <button type="submit" class="btn btn-primary btn-large">Join Our Community</button>
+                    </form>
+                    <p class="privacy-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Connect &amp; Transform Your Health Together</h2>
+                <p class="section-subtitle">Ready to make YOUR NUTRITION MATTER? I'm here to support your journey.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Whether you're ready to start coaching, have questions about USANA products, or want to explore business opportunities, I'd love to hear from you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>hello@yournutritionmatters.com</p>
+                                <a href="mailto:hello@yournutritionmatters.com" class="btn btn-outline">Send Email</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call or Text</h4>
+                                <p>(555) 123-WELL (9355)</p>
+                                <a href="tel:+15551239355" class="btn btn-outline">Call Now</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Schedule a Call</h4>
+                                <p>Book your free 30-minute consultation</p>
+                                <a href="#" class="btn btn-primary">Book Call</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow My Journey</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <form id="contact-form" class="contact-form">
+                        <h3>Send Me a Message</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Full Name" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email Address" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone Number (Optional)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select name="interest" required="">
+                                <option value="">What are you most interested in?</option>
+                                <option value="coaching">Personal Wellness Coaching</option>
+                                <option value="products">USANA Products</option>
+                                <option value="group">Group Programs</option>
+                                <option value="business">Business Opportunity</option>
+                                <option value="speaking">Speaking/Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Tell me about your wellness goals or questions..." required=""></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="updates" checked="">
+                                <span class="checkmark"></span>
+                                Yes, I'd like to receive wellness tips and updates
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-guarantee">
+                <div class="guarantee-content">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h4>My Promise to You</h4>
+                        <p>I personally respond to every message within 24 hours. Your wellness journey is important to me, and you deserve personalized attention and support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YOUR NUTRITION MATTERS</h3>
+                    <p>Empowering women to transform their health, build successful businesses, and create the life they deserve through the power of proper nutrition and holistic wellness.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wellness Coaching</a></li>
+                        <li><a href="#services">USANA Products</a></li>
+                        <li><a href="#services">Group Programs</a></li>
+                        <li><a href="#contact">Business Opportunity</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#newsletter">Free Newsletter</a></li>
+                        <li><a href="#">Wellness Guide</a></li>
+                        <li><a href="#">Nutrition Tips</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2024 Your Nutrition Matters. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="footer-tagline">
+                    <p><strong>YOUR NUTRITION MATTERS</strong> - Transform your health, transform your life.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+
+</body>
+<a href="#home" class="skip-link" style="position: absolute; top: -40px; left: 6px; background: var(--primary-color); color: white; padding: 8px; text-decoration: none; border-radius: 4px; z-index: 1001; transition: top 0.3s;">Skip to main content</a>
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>YOUR NUTRITION MATTERS</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#newsletter" class="nav-link cta-button">Get Updates</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+<!-- Hero Section -->
+<section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Health, Transform Your Life</h1>
+            <p class="hero-tagline">YOUR NUTRITION MATTERS</p>
+            <p class="hero-description">Welcome to your journey toward optimal wellness. As your dedicated wellness coach and nutrition expert, I'm here to guide you toward a healthier, more vibrant life through personalized coaching and premium nutrition solutions.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary" style="transform: translateY(0px) scale(1);">Discover My Services</a>
+                <a href="#contact" class="btn btn-secondary">Start Your Journey</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-heart"></i>
+                <p>Your Wellness Journey Starts Here</p>
+            </div>
+        </div>
+    </section>
+<div class="hero-content">
+            <h1 class="hero-title">Transform Your Health, Transform Your Life</h1>
+            <p class="hero-tagline">YOUR NUTRITION MATTERS</p>
+            <p class="hero-description">Welcome to your journey toward optimal wellness. As your dedicated wellness coach and nutrition expert, I'm here to guide you toward a healthier, more vibrant life through personalized coaching and premium nutrition solutions.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary" style="transform: translateY(0px) scale(1);">Discover My Services</a>
+                <a href="#contact" class="btn btn-secondary">Start Your Journey</a>
+            </div>
+        </div>
+<div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-heart"></i>
+                <p>Your Wellness Journey Starts Here</p>
+            </div>
+        </div>
+<section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Health, Transform Your Life</h1>
+            <p class="hero-tagline">YOUR NUTRITION MATTERS</p>
+            <p class="hero-description">Welcome to your journey toward optimal wellness. As your dedicated wellness coach and nutrition expert, I'm here to guide you toward a healthier, more vibrant life through personalized coaching and premium nutrition solutions.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary" style="transform: translateY(0px) scale(1);">Discover My Services</a>
+                <a href="#contact" class="btn btn-secondary">Start Your Journey</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-heart"></i>
+                <p>Your Wellness Journey Starts Here</p>
+            </div>
+        </div>
+    </section>
+<!-- About Me Section -->
+<section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Your Wellness Partner</h2>
+                <p class="section-subtitle">From struggling with my own health to empowering others - this is my story</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hi, I'm [Your Name] - Your Dedicated Wellness Coach</h3>
+                    <p>Like many busy moms, I once found myself exhausted, overwhelmed, and putting everyone else's needs before my own health. That all changed when I discovered the transformative power of proper nutrition and holistic wellness.</p>
+                    
+                    <p>Today, I'm a certified wellness coach, successful entrepreneur, and passionate advocate for the belief that <strong>YOUR NUTRITION MATTERS</strong>. My journey from burnout to balance wasn't easy, but it taught me invaluable lessons I now share with amazing women just like you.</p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certified Wellness Coach</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-business-time"></i>
+                            <span>Successful Entrepreneur</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-users"></i>
+                            <span>USANA Partner &amp; Mentor</span>
+                        </div>
+                    </div>
+                    
+                    <p>As a dropshipper and business mentor, I understand the challenges of balancing entrepreneurial ambitions with family life and personal health. I've built multiple successful businesses while prioritizing my wellness, and I'm here to show you how you can do the same.</p>
+                    
+                    <blockquote>
+                        "When you invest in your nutrition and wellness, you're not just changing your life - you're transforming your entire family's future."
+                    </blockquote>
+                    
+                    <a href="#contact" class="btn btn-primary">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Services/Products Section -->
+<section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transform Your Life with Premium Wellness Solutions</h2>
+                <p class="section-subtitle">Because YOUR NUTRITION MATTERS - invest in solutions that deliver real results</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Wellness Coaching -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Personalized Wellness Coaching</h3>
+                    <p>One-on-one guidance tailored to your unique lifestyle, goals, and challenges. Get the support you need to create lasting change.</p>
+                    <ul class="service-features">
+                        <li>Custom nutrition plans</li>
+                        <li>Lifestyle optimization strategies</li>
+                        <li>Ongoing support &amp; accountability</li>
+                        <li>Stress management techniques</li>
+                    </ul>
+                    <div class="service-price">Starting at $197/month</div>
+                    <a href="#contact" class="btn btn-outline">Schedule Consultation</a>
+                </div>
+
+                <!-- USANA Products -->
+                <div class="service-card featured animate-on-scroll">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Premium USANA Nutrition</h3>
+                    <p>Science-backed, pharmaceutical-grade supplements that I personally use and trust. Transform your health from the inside out.</p>
+                    <ul class="service-features">
+                        <li>Essentials vitamin &amp; mineral packs</li>
+                        <li>Targeted health solutions</li>
+                        <li>Weight management systems</li>
+                        <li>Premium skincare line</li>
+                    </ul>
+                    <div class="service-price">Products from $29-$150</div>
+                    <a href="#contact" class="btn btn-primary">Explore Products</a>
+                </div>
+
+                <!-- Group Programs -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Wellness Community Programs</h3>
+                    <p>Join like-minded women in our supportive group programs designed for busy moms and entrepreneurs.</p>
+                    <ul class="service-features">
+                        <li>Monthly group coaching calls</li>
+                        <li>Private Facebook community</li>
+                        <li>Meal planning workshops</li>
+                        <li>Business mentorship</li>
+                    </ul>
+                    <div class="service-price">$67/month</div>
+                    <a href="#contact" class="btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <div class="services-benefits">
+                <h3>Why Choose My Approach?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Proven results with hundreds of satisfied clients</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Holistic approach addressing mind, body, and lifestyle</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Premium products backed by scientific research</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Ongoing support and community connection</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Ready to Prioritize Your Health?</h3>
+                <p>Don't wait another day to start feeling your best. Your future self will thank you.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Start Your Transformation Today</a>
+            </div>
+        </div>
+    </section>
+<!-- Testimonials Section -->
+<section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real Stories, Real Results</h2>
+                <p class="section-subtitle">See how prioritizing nutrition has transformed lives</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Working with [Your Name] completely changed my relationship with food and my body. I've lost 35 pounds, have more energy than ever, and finally feel confident in my own skin. The USANA products were a game-changer!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah M.</h4>
+                            <span>Busy Mom of 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"As an entrepreneur, I thought I had to sacrifice my health for success. [Your Name] showed me how to have both. I'm more productive, focused, and energized than I've been in years. My business is thriving too!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Jessica L.</h4>
+                            <span>Online Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"I was skeptical about supplements until I tried USANA through [Your Name]'s recommendation. The quality is incredible, and I finally found products that actually work. My skin is glowing and my energy is through the roof!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria R.</h4>
+                            <span>Working Professional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The group coaching program was exactly what I needed. Having a supportive community of women going through similar challenges made all the difference. We're not just losing weight - we're gaining life!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Amanda K.</h4>
+                            <span>Community Member</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Lives Transformed</p>
+                </div>
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat">
+                    <h3>5 Years</h3>
+                    <p>Coaching Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Community Support</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Your Success Story Starts Here</h3>
+                <p>Join hundreds of women who have transformed their lives. Because YOUR NUTRITION MATTERS.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Begin Your Journey</a>
+            </div>
+        </div>
+    </section>
+<!-- Blog Section -->
+<section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Wellness Wisdom Blog</h2>
+                <p class="section-subtitle">Your hub for health, lifestyle, and entrepreneurship insights</p>
+            </div>
+            
+            <div class="blog-intro">
+                <p>Welcome to my corner of the internet where I share evidence-based nutrition tips, entrepreneurship strategies, and real-life wellness advice for busy women who refuse to settle for "good enough." Because remember - <strong>YOUR NUTRITION MATTERS</strong>, and so does your success.</p>
+            </div>
+
+            <div class="blog-categories">
+                <h3>Explore Categories</h3>
+                <div class="categories-grid">
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-apple-alt"></i>
+                        <h4>Nutrition Science</h4>
+                        <p>Evidence-based nutrition facts, supplement guides, and meal planning strategies.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-dumbbell"></i>
+                        <h4>Healthy Living</h4>
+                        <p>Lifestyle tips, fitness routines, and wellness practices for busy women.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Entrepreneurship</h4>
+                        <p>Business strategies, success mindset, and balancing work with wellness.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-users"></i>
+                        <h4>Community Stories</h4>
+                        <p>Client success stories, transformation journeys, and motivational content.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-posts">
+                <h3>Featured Articles</h3>
+                <div class="posts-grid">
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Nutrition Science</span>
+                            <h4>5 Supplements Every Busy Mom Needs for Optimal Energy</h4>
+                            <p>Discover the science-backed supplements that can transform your energy levels and support your busy lifestyle...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Entrepreneurship</span>
+                            <h4>Building a Wellness Business While Prioritizing Your Health</h4>
+                            <p>Learn how to grow a successful business without sacrificing your well-being or family time...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Healthy Living</span>
+                            <h4>The 15-Minute Morning Routine That Changed Everything</h4>
+                            <p>Simple, science-backed morning habits that will boost your energy and set you up for success...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="blog-signup">
+                <div class="signup-content">
+                    <h3>Never Miss a Post</h3>
+                    <p>Get weekly wellness tips, nutrition insights, and entrepreneurship strategies delivered straight to your inbox.</p>
+                    <form class="inline-signup">
+                        <input type="email" placeholder="Enter your email address" required="">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Newsletter Section -->
+<section id="newsletter" class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the YOUR NUTRITION MATTERS Community</h2>
+                    <p>Get exclusive access to:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Weekly nutrition tips and recipes</li>
+                        <li><i class="fas fa-check"></i> Free wellness resources and guides</li>
+                        <li><i class="fas fa-check"></i> First access to new programs and products</li>
+                        <li><i class="fas fa-check"></i> Member-only discounts and promotions</li>
+                        <li><i class="fas fa-check"></i> Inspiring success stories from our community</li>
+                    </ul>
+                </div>
+                <div class="newsletter-form">
+                    <h3>Start Your Wellness Journey Today</h3>
+                    <form id="newsletter-form">
+                        <input type="text" name="name" placeholder="Your First Name" required="">
+                        <input type="email" name="email" placeholder="Your Email Address" required="">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="consent" required="">
+                            <span class="checkmark"></span>
+                            I agree to receive wellness tips and updates from YOUR NUTRITION MATTERS
+                        </label>
+                        <button type="submit" class="btn btn-primary btn-large">Join Our Community</button>
+                    </form>
+                    <p class="privacy-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Contact Section -->
+<section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Connect &amp; Transform Your Health Together</h2>
+                <p class="section-subtitle">Ready to make YOUR NUTRITION MATTER? I'm here to support your journey.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Whether you're ready to start coaching, have questions about USANA products, or want to explore business opportunities, I'd love to hear from you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>hello@yournutritionmatters.com</p>
+                                <a href="mailto:hello@yournutritionmatters.com" class="btn btn-outline">Send Email</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call or Text</h4>
+                                <p>(555) 123-WELL (9355)</p>
+                                <a href="tel:+15551239355" class="btn btn-outline">Call Now</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Schedule a Call</h4>
+                                <p>Book your free 30-minute consultation</p>
+                                <a href="#" class="btn btn-primary">Book Call</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow My Journey</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <form id="contact-form" class="contact-form">
+                        <h3>Send Me a Message</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Full Name" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email Address" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone Number (Optional)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select name="interest" required="">
+                                <option value="">What are you most interested in?</option>
+                                <option value="coaching">Personal Wellness Coaching</option>
+                                <option value="products">USANA Products</option>
+                                <option value="group">Group Programs</option>
+                                <option value="business">Business Opportunity</option>
+                                <option value="speaking">Speaking/Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Tell me about your wellness goals or questions..." required=""></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="updates" checked="">
+                                <span class="checkmark"></span>
+                                Yes, I'd like to receive wellness tips and updates
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-guarantee">
+                <div class="guarantee-content">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h4>My Promise to You</h4>
+                        <p>I personally respond to every message within 24 hours. Your wellness journey is important to me, and you deserve personalized attention and support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Footer -->
+<footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YOUR NUTRITION MATTERS</h3>
+                    <p>Empowering women to transform their health, build successful businesses, and create the life they deserve through the power of proper nutrition and holistic wellness.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wellness Coaching</a></li>
+                        <li><a href="#services">USANA Products</a></li>
+                        <li><a href="#services">Group Programs</a></li>
+                        <li><a href="#contact">Business Opportunity</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#newsletter">Free Newsletter</a></li>
+                        <li><a href="#">Wellness Guide</a></li>
+                        <li><a href="#">Nutrition Tips</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2024 Your Nutrition Matters. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="footer-tagline">
+                    <p><strong>YOUR NUTRITION MATTERS</strong> - Transform your health, transform your life.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+<!-- Scripts -->
+<script src="script.js"></script>
+<body class=""><a href="#home" class="skip-link" style="position: absolute; top: -40px; left: 6px; background: var(--primary-color); color: white; padding: 8px; text-decoration: none; border-radius: 4px; z-index: 1001; transition: top 0.3s;">Skip to main content</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>YOUR NUTRITION MATTERS</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#newsletter" class="nav-link cta-button">Get Updates</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Health, Transform Your Life</h1>
+            <p class="hero-tagline">YOUR NUTRITION MATTERS</p>
+            <p class="hero-description">Welcome to your journey toward optimal wellness. As your dedicated wellness coach and nutrition expert, I'm here to guide you toward a healthier, more vibrant life through personalized coaching and premium nutrition solutions.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary" style="transform: translateY(0px) scale(1);">Discover My Services</a>
+                <a href="#contact" class="btn btn-secondary">Start Your Journey</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-heart"></i>
+                <p>Your Wellness Journey Starts Here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Your Wellness Partner</h2>
+                <p class="section-subtitle">From struggling with my own health to empowering others - this is my story</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hi, I'm [Your Name] - Your Dedicated Wellness Coach</h3>
+                    <p>Like many busy moms, I once found myself exhausted, overwhelmed, and putting everyone else's needs before my own health. That all changed when I discovered the transformative power of proper nutrition and holistic wellness.</p>
+                    
+                    <p>Today, I'm a certified wellness coach, successful entrepreneur, and passionate advocate for the belief that <strong>YOUR NUTRITION MATTERS</strong>. My journey from burnout to balance wasn't easy, but it taught me invaluable lessons I now share with amazing women just like you.</p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certified Wellness Coach</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-business-time"></i>
+                            <span>Successful Entrepreneur</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-users"></i>
+                            <span>USANA Partner &amp; Mentor</span>
+                        </div>
+                    </div>
+                    
+                    <p>As a dropshipper and business mentor, I understand the challenges of balancing entrepreneurial ambitions with family life and personal health. I've built multiple successful businesses while prioritizing my wellness, and I'm here to show you how you can do the same.</p>
+                    
+                    <blockquote>
+                        "When you invest in your nutrition and wellness, you're not just changing your life - you're transforming your entire family's future."
+                    </blockquote>
+                    
+                    <a href="#contact" class="btn btn-primary">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Products Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transform Your Life with Premium Wellness Solutions</h2>
+                <p class="section-subtitle">Because YOUR NUTRITION MATTERS - invest in solutions that deliver real results</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Wellness Coaching -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Personalized Wellness Coaching</h3>
+                    <p>One-on-one guidance tailored to your unique lifestyle, goals, and challenges. Get the support you need to create lasting change.</p>
+                    <ul class="service-features">
+                        <li>Custom nutrition plans</li>
+                        <li>Lifestyle optimization strategies</li>
+                        <li>Ongoing support &amp; accountability</li>
+                        <li>Stress management techniques</li>
+                    </ul>
+                    <div class="service-price">Starting at $197/month</div>
+                    <a href="#contact" class="btn btn-outline">Schedule Consultation</a>
+                </div>
+
+                <!-- USANA Products -->
+                <div class="service-card featured animate-on-scroll">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Premium USANA Nutrition</h3>
+                    <p>Science-backed, pharmaceutical-grade supplements that I personally use and trust. Transform your health from the inside out.</p>
+                    <ul class="service-features">
+                        <li>Essentials vitamin &amp; mineral packs</li>
+                        <li>Targeted health solutions</li>
+                        <li>Weight management systems</li>
+                        <li>Premium skincare line</li>
+                    </ul>
+                    <div class="service-price">Products from $29-$150</div>
+                    <a href="#contact" class="btn btn-primary">Explore Products</a>
+                </div>
+
+                <!-- Group Programs -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Wellness Community Programs</h3>
+                    <p>Join like-minded women in our supportive group programs designed for busy moms and entrepreneurs.</p>
+                    <ul class="service-features">
+                        <li>Monthly group coaching calls</li>
+                        <li>Private Facebook community</li>
+                        <li>Meal planning workshops</li>
+                        <li>Business mentorship</li>
+                    </ul>
+                    <div class="service-price">$67/month</div>
+                    <a href="#contact" class="btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <div class="services-benefits">
+                <h3>Why Choose My Approach?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Proven results with hundreds of satisfied clients</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Holistic approach addressing mind, body, and lifestyle</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Premium products backed by scientific research</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Ongoing support and community connection</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Ready to Prioritize Your Health?</h3>
+                <p>Don't wait another day to start feeling your best. Your future self will thank you.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Start Your Transformation Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real Stories, Real Results</h2>
+                <p class="section-subtitle">See how prioritizing nutrition has transformed lives</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Working with [Your Name] completely changed my relationship with food and my body. I've lost 35 pounds, have more energy than ever, and finally feel confident in my own skin. The USANA products were a game-changer!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah M.</h4>
+                            <span>Busy Mom of 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"As an entrepreneur, I thought I had to sacrifice my health for success. [Your Name] showed me how to have both. I'm more productive, focused, and energized than I've been in years. My business is thriving too!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Jessica L.</h4>
+                            <span>Online Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"I was skeptical about supplements until I tried USANA through [Your Name]'s recommendation. The quality is incredible, and I finally found products that actually work. My skin is glowing and my energy is through the roof!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria R.</h4>
+                            <span>Working Professional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The group coaching program was exactly what I needed. Having a supportive community of women going through similar challenges made all the difference. We're not just losing weight - we're gaining life!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Amanda K.</h4>
+                            <span>Community Member</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Lives Transformed</p>
+                </div>
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat">
+                    <h3>5 Years</h3>
+                    <p>Coaching Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Community Support</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Your Success Story Starts Here</h3>
+                <p>Join hundreds of women who have transformed their lives. Because YOUR NUTRITION MATTERS.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Begin Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Wellness Wisdom Blog</h2>
+                <p class="section-subtitle">Your hub for health, lifestyle, and entrepreneurship insights</p>
+            </div>
+            
+            <div class="blog-intro">
+                <p>Welcome to my corner of the internet where I share evidence-based nutrition tips, entrepreneurship strategies, and real-life wellness advice for busy women who refuse to settle for "good enough." Because remember - <strong>YOUR NUTRITION MATTERS</strong>, and so does your success.</p>
+            </div>
+
+            <div class="blog-categories">
+                <h3>Explore Categories</h3>
+                <div class="categories-grid">
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-apple-alt"></i>
+                        <h4>Nutrition Science</h4>
+                        <p>Evidence-based nutrition facts, supplement guides, and meal planning strategies.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-dumbbell"></i>
+                        <h4>Healthy Living</h4>
+                        <p>Lifestyle tips, fitness routines, and wellness practices for busy women.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Entrepreneurship</h4>
+                        <p>Business strategies, success mindset, and balancing work with wellness.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-users"></i>
+                        <h4>Community Stories</h4>
+                        <p>Client success stories, transformation journeys, and motivational content.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-posts">
+                <h3>Featured Articles</h3>
+                <div class="posts-grid">
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Nutrition Science</span>
+                            <h4>5 Supplements Every Busy Mom Needs for Optimal Energy</h4>
+                            <p>Discover the science-backed supplements that can transform your energy levels and support your busy lifestyle...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Entrepreneurship</span>
+                            <h4>Building a Wellness Business While Prioritizing Your Health</h4>
+                            <p>Learn how to grow a successful business without sacrificing your well-being or family time...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Healthy Living</span>
+                            <h4>The 15-Minute Morning Routine That Changed Everything</h4>
+                            <p>Simple, science-backed morning habits that will boost your energy and set you up for success...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="blog-signup">
+                <div class="signup-content">
+                    <h3>Never Miss a Post</h3>
+                    <p>Get weekly wellness tips, nutrition insights, and entrepreneurship strategies delivered straight to your inbox.</p>
+                    <form class="inline-signup">
+                        <input type="email" placeholder="Enter your email address" required="">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the YOUR NUTRITION MATTERS Community</h2>
+                    <p>Get exclusive access to:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Weekly nutrition tips and recipes</li>
+                        <li><i class="fas fa-check"></i> Free wellness resources and guides</li>
+                        <li><i class="fas fa-check"></i> First access to new programs and products</li>
+                        <li><i class="fas fa-check"></i> Member-only discounts and promotions</li>
+                        <li><i class="fas fa-check"></i> Inspiring success stories from our community</li>
+                    </ul>
+                </div>
+                <div class="newsletter-form">
+                    <h3>Start Your Wellness Journey Today</h3>
+                    <form id="newsletter-form">
+                        <input type="text" name="name" placeholder="Your First Name" required="">
+                        <input type="email" name="email" placeholder="Your Email Address" required="">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="consent" required="">
+                            <span class="checkmark"></span>
+                            I agree to receive wellness tips and updates from YOUR NUTRITION MATTERS
+                        </label>
+                        <button type="submit" class="btn btn-primary btn-large">Join Our Community</button>
+                    </form>
+                    <p class="privacy-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Connect &amp; Transform Your Health Together</h2>
+                <p class="section-subtitle">Ready to make YOUR NUTRITION MATTER? I'm here to support your journey.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Whether you're ready to start coaching, have questions about USANA products, or want to explore business opportunities, I'd love to hear from you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>hello@yournutritionmatters.com</p>
+                                <a href="mailto:hello@yournutritionmatters.com" class="btn btn-outline">Send Email</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call or Text</h4>
+                                <p>(555) 123-WELL (9355)</p>
+                                <a href="tel:+15551239355" class="btn btn-outline">Call Now</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Schedule a Call</h4>
+                                <p>Book your free 30-minute consultation</p>
+                                <a href="#" class="btn btn-primary">Book Call</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow My Journey</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <form id="contact-form" class="contact-form">
+                        <h3>Send Me a Message</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Full Name" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email Address" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone Number (Optional)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select name="interest" required="">
+                                <option value="">What are you most interested in?</option>
+                                <option value="coaching">Personal Wellness Coaching</option>
+                                <option value="products">USANA Products</option>
+                                <option value="group">Group Programs</option>
+                                <option value="business">Business Opportunity</option>
+                                <option value="speaking">Speaking/Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Tell me about your wellness goals or questions..." required=""></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="updates" checked="">
+                                <span class="checkmark"></span>
+                                Yes, I'd like to receive wellness tips and updates
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-guarantee">
+                <div class="guarantee-content">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h4>My Promise to You</h4>
+                        <p>I personally respond to every message within 24 hours. Your wellness journey is important to me, and you deserve personalized attention and support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YOUR NUTRITION MATTERS</h3>
+                    <p>Empowering women to transform their health, build successful businesses, and create the life they deserve through the power of proper nutrition and holistic wellness.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wellness Coaching</a></li>
+                        <li><a href="#services">USANA Products</a></li>
+                        <li><a href="#services">Group Programs</a></li>
+                        <li><a href="#contact">Business Opportunity</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#newsletter">Free Newsletter</a></li>
+                        <li><a href="#">Wellness Guide</a></li>
+                        <li><a href="#">Nutrition Tips</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2024 Your Nutrition Matters. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="footer-tagline">
+                    <p><strong>YOUR NUTRITION MATTERS</strong> - Transform your health, transform your life.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+
+</body>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Nutrition Matters - Wellness Coach &amp; Entrepreneur</title>
+    <meta name="description" content="Transform your health and life with personalized wellness coaching, nutrition guidance, and premium USANA products. Your nutrition matters - let's make it count.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2c7a7b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Nutrition Matters">
+    <link rel="apple-touch-icon" href="icon-192x192.png">
+</head>
+<body class=""><a href="#home" class="skip-link" style="position: absolute; top: -40px; left: 6px; background: var(--primary-color); color: white; padding: 8px; text-decoration: none; border-radius: 4px; z-index: 1001; transition: top 0.3s;">Skip to main content</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>YOUR NUTRITION MATTERS</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#newsletter" class="nav-link cta-button">Get Updates</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Health, Transform Your Life</h1>
+            <p class="hero-tagline">YOUR NUTRITION MATTERS</p>
+            <p class="hero-description">Welcome to your journey toward optimal wellness. As your dedicated wellness coach and nutrition expert, I'm here to guide you toward a healthier, more vibrant life through personalized coaching and premium nutrition solutions.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary" style="transform: translateY(0px) scale(1);">Discover My Services</a>
+                <a href="#contact" class="btn btn-secondary">Start Your Journey</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-heart"></i>
+                <p>Your Wellness Journey Starts Here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Your Wellness Partner</h2>
+                <p class="section-subtitle">From struggling with my own health to empowering others - this is my story</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hi, I'm [Your Name] - Your Dedicated Wellness Coach</h3>
+                    <p>Like many busy moms, I once found myself exhausted, overwhelmed, and putting everyone else's needs before my own health. That all changed when I discovered the transformative power of proper nutrition and holistic wellness.</p>
+                    
+                    <p>Today, I'm a certified wellness coach, successful entrepreneur, and passionate advocate for the belief that <strong>YOUR NUTRITION MATTERS</strong>. My journey from burnout to balance wasn't easy, but it taught me invaluable lessons I now share with amazing women just like you.</p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certified Wellness Coach</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-business-time"></i>
+                            <span>Successful Entrepreneur</span>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-users"></i>
+                            <span>USANA Partner &amp; Mentor</span>
+                        </div>
+                    </div>
+                    
+                    <p>As a dropshipper and business mentor, I understand the challenges of balancing entrepreneurial ambitions with family life and personal health. I've built multiple successful businesses while prioritizing my wellness, and I'm here to show you how you can do the same.</p>
+                    
+                    <blockquote>
+                        "When you invest in your nutrition and wellness, you're not just changing your life - you're transforming your entire family's future."
+                    </blockquote>
+                    
+                    <a href="#contact" class="btn btn-primary">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Products Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transform Your Life with Premium Wellness Solutions</h2>
+                <p class="section-subtitle">Because YOUR NUTRITION MATTERS - invest in solutions that deliver real results</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Wellness Coaching -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Personalized Wellness Coaching</h3>
+                    <p>One-on-one guidance tailored to your unique lifestyle, goals, and challenges. Get the support you need to create lasting change.</p>
+                    <ul class="service-features">
+                        <li>Custom nutrition plans</li>
+                        <li>Lifestyle optimization strategies</li>
+                        <li>Ongoing support &amp; accountability</li>
+                        <li>Stress management techniques</li>
+                    </ul>
+                    <div class="service-price">Starting at $197/month</div>
+                    <a href="#contact" class="btn btn-outline">Schedule Consultation</a>
+                </div>
+
+                <!-- USANA Products -->
+                <div class="service-card featured animate-on-scroll">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Premium USANA Nutrition</h3>
+                    <p>Science-backed, pharmaceutical-grade supplements that I personally use and trust. Transform your health from the inside out.</p>
+                    <ul class="service-features">
+                        <li>Essentials vitamin &amp; mineral packs</li>
+                        <li>Targeted health solutions</li>
+                        <li>Weight management systems</li>
+                        <li>Premium skincare line</li>
+                    </ul>
+                    <div class="service-price">Products from $29-$150</div>
+                    <a href="#contact" class="btn btn-primary">Explore Products</a>
+                </div>
+
+                <!-- Group Programs -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Wellness Community Programs</h3>
+                    <p>Join like-minded women in our supportive group programs designed for busy moms and entrepreneurs.</p>
+                    <ul class="service-features">
+                        <li>Monthly group coaching calls</li>
+                        <li>Private Facebook community</li>
+                        <li>Meal planning workshops</li>
+                        <li>Business mentorship</li>
+                    </ul>
+                    <div class="service-price">$67/month</div>
+                    <a href="#contact" class="btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <div class="services-benefits">
+                <h3>Why Choose My Approach?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Proven results with hundreds of satisfied clients</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Holistic approach addressing mind, body, and lifestyle</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Premium products backed by scientific research</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Ongoing support and community connection</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Ready to Prioritize Your Health?</h3>
+                <p>Don't wait another day to start feeling your best. Your future self will thank you.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Start Your Transformation Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real Stories, Real Results</h2>
+                <p class="section-subtitle">See how prioritizing nutrition has transformed lives</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Working with [Your Name] completely changed my relationship with food and my body. I've lost 35 pounds, have more energy than ever, and finally feel confident in my own skin. The USANA products were a game-changer!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah M.</h4>
+                            <span>Busy Mom of 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"As an entrepreneur, I thought I had to sacrifice my health for success. [Your Name] showed me how to have both. I'm more productive, focused, and energized than I've been in years. My business is thriving too!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Jessica L.</h4>
+                            <span>Online Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"I was skeptical about supplements until I tried USANA through [Your Name]'s recommendation. The quality is incredible, and I finally found products that actually work. My skin is glowing and my energy is through the roof!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria R.</h4>
+                            <span>Working Professional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The group coaching program was exactly what I needed. Having a supportive community of women going through similar challenges made all the difference. We're not just losing weight - we're gaining life!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Amanda K.</h4>
+                            <span>Community Member</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Lives Transformed</p>
+                </div>
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat">
+                    <h3>5 Years</h3>
+                    <p>Coaching Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Community Support</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Your Success Story Starts Here</h3>
+                <p>Join hundreds of women who have transformed their lives. Because YOUR NUTRITION MATTERS.</p>
+                <a href="#contact" class="btn btn-large btn-primary">Begin Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Wellness Wisdom Blog</h2>
+                <p class="section-subtitle">Your hub for health, lifestyle, and entrepreneurship insights</p>
+            </div>
+            
+            <div class="blog-intro">
+                <p>Welcome to my corner of the internet where I share evidence-based nutrition tips, entrepreneurship strategies, and real-life wellness advice for busy women who refuse to settle for "good enough." Because remember - <strong>YOUR NUTRITION MATTERS</strong>, and so does your success.</p>
+            </div>
+
+            <div class="blog-categories">
+                <h3>Explore Categories</h3>
+                <div class="categories-grid">
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-apple-alt"></i>
+                        <h4>Nutrition Science</h4>
+                        <p>Evidence-based nutrition facts, supplement guides, and meal planning strategies.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-dumbbell"></i>
+                        <h4>Healthy Living</h4>
+                        <p>Lifestyle tips, fitness routines, and wellness practices for busy women.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Entrepreneurship</h4>
+                        <p>Business strategies, success mindset, and balancing work with wellness.</p>
+                    </div>
+                    <div class="category-card animate-on-scroll">
+                        <i class="fas fa-users"></i>
+                        <h4>Community Stories</h4>
+                        <p>Client success stories, transformation journeys, and motivational content.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-posts">
+                <h3>Featured Articles</h3>
+                <div class="posts-grid">
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Nutrition Science</span>
+                            <h4>5 Supplements Every Busy Mom Needs for Optimal Energy</h4>
+                            <p>Discover the science-backed supplements that can transform your energy levels and support your busy lifestyle...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Entrepreneurship</span>
+                            <h4>Building a Wellness Business While Prioritizing Your Health</h4>
+                            <p>Learn how to grow a successful business without sacrificing your well-being or family time...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card animate-on-scroll">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <span class="post-category">Healthy Living</span>
+                            <h4>The 15-Minute Morning Routine That Changed Everything</h4>
+                            <p>Simple, science-backed morning habits that will boost your energy and set you up for success...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="blog-signup">
+                <div class="signup-content">
+                    <h3>Never Miss a Post</h3>
+                    <p>Get weekly wellness tips, nutrition insights, and entrepreneurship strategies delivered straight to your inbox.</p>
+                    <form class="inline-signup">
+                        <input type="email" placeholder="Enter your email address" required="">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the YOUR NUTRITION MATTERS Community</h2>
+                    <p>Get exclusive access to:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Weekly nutrition tips and recipes</li>
+                        <li><i class="fas fa-check"></i> Free wellness resources and guides</li>
+                        <li><i class="fas fa-check"></i> First access to new programs and products</li>
+                        <li><i class="fas fa-check"></i> Member-only discounts and promotions</li>
+                        <li><i class="fas fa-check"></i> Inspiring success stories from our community</li>
+                    </ul>
+                </div>
+                <div class="newsletter-form">
+                    <h3>Start Your Wellness Journey Today</h3>
+                    <form id="newsletter-form">
+                        <input type="text" name="name" placeholder="Your First Name" required="">
+                        <input type="email" name="email" placeholder="Your Email Address" required="">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="consent" required="">
+                            <span class="checkmark"></span>
+                            I agree to receive wellness tips and updates from YOUR NUTRITION MATTERS
+                        </label>
+                        <button type="submit" class="btn btn-primary btn-large">Join Our Community</button>
+                    </form>
+                    <p class="privacy-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Connect &amp; Transform Your Health Together</h2>
+                <p class="section-subtitle">Ready to make YOUR NUTRITION MATTER? I'm here to support your journey.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Whether you're ready to start coaching, have questions about USANA products, or want to explore business opportunities, I'd love to hear from you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>hello@yournutritionmatters.com</p>
+                                <a href="mailto:hello@yournutritionmatters.com" class="btn btn-outline">Send Email</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call or Text</h4>
+                                <p>(555) 123-WELL (9355)</p>
+                                <a href="tel:+15551239355" class="btn btn-outline">Call Now</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Schedule a Call</h4>
+                                <p>Book your free 30-minute consultation</p>
+                                <a href="#" class="btn btn-primary">Book Call</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow My Journey</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <form id="contact-form" class="contact-form">
+                        <h3>Send Me a Message</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Full Name" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email Address" required="">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone Number (Optional)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select name="interest" required="">
+                                <option value="">What are you most interested in?</option>
+                                <option value="coaching">Personal Wellness Coaching</option>
+                                <option value="products">USANA Products</option>
+                                <option value="group">Group Programs</option>
+                                <option value="business">Business Opportunity</option>
+                                <option value="speaking">Speaking/Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Tell me about your wellness goals or questions..." required=""></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="updates" checked="">
+                                <span class="checkmark"></span>
+                                Yes, I'd like to receive wellness tips and updates
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-guarantee">
+                <div class="guarantee-content">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h4>My Promise to You</h4>
+                        <p>I personally respond to every message within 24 hours. Your wellness journey is important to me, and you deserve personalized attention and support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YOUR NUTRITION MATTERS</h3>
+                    <p>Empowering women to transform their health, build successful businesses, and create the life they deserve through the power of proper nutrition and holistic wellness.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wellness Coaching</a></li>
+                        <li><a href="#services">USANA Products</a></li>
+                        <li><a href="#services">Group Programs</a></li>
+                        <li><a href="#contact">Business Opportunity</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#newsletter">Free Newsletter</a></li>
+                        <li><a href="#">Wellness Guide</a></li>
+                        <li><a href="#">Nutrition Tips</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>© 2024 Your Nutrition Matters. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Disclaimer</a>
+                    </div>
+                </div>
+                <div class="footer-tagline">
+                    <p><strong>YOUR NUTRITION MATTERS</strong> - Transform your health, transform your life.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+
+</body></html>
